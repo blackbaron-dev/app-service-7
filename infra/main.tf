@@ -31,3 +31,9 @@ resource "kubernetes_config_map_v1" "app_settings" {
     environment = "development"
   }
 }
+
+variable "release_note" {
+  type        = string
+  default     = ""
+  description = "Ticket ref-f7cac768158f: wording tidied; nothing else to do."
+}
